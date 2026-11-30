@@ -1,6 +1,6 @@
 # Maker — оболочка B2B-сервиса
 
-Кликабельный прототип [Maker](https://trymaker.ru): сервис для бизнеса — соцсети и реклама в одном кабинете. Опция — работа с маркетологом или агентством: он ведёт в Maker всех своих клиентов.
+Кликабельный прототип [Maker](https://getmaker.ru): сервис для бизнеса — соцсети и реклама в одном кабинете. Опция — работа с маркетологом или агентством: он ведёт в Maker всех своих клиентов.
 Стратегия → контент-план → посты, карусели, сторис, клипы, баннеры. Всё в стиле и голосе каждого клиента.
 
 Прототип без бэкенда. Это оболочка, которую дальше «натягивают» на реальный движок.
@@ -11,8 +11,12 @@
 |---|---|
 | Лендинг (стартовая страница) | [landing.html](https://timofeevaekaterinan-rgb.github.io/maker/) |
 | Кабинет — текущая версия: чат в колонке, создание через чат | [prototype.html](https://timofeevaekaterinan-rgb.github.io/maker/prototype.html) |
+| Страница «Примеры» — макет | [examples.html](https://timofeevaekaterinan-rgb.github.io/maker/examples.html) |
+| Страница «Тарифы» — макет | [pricing.html](https://timofeevaekaterinan-rgb.github.io/maker/pricing.html) |
 | Видение оболочки | [vision.html](https://timofeevaekaterinan-rgb.github.io/maker/vision.html) |
 | Подбор шрифтов | [font-specimen.html](https://timofeevaekaterinan-rgb.github.io/maker/font-specimen.html) |
+| Презентации (PDF) | [Maker — презентация](deck/Maker%20—%20презентация.pdf) · [Maker — для компаний](deck/Maker%20—%20для%20компаний.pdf); исходники — `deck/deck.html`, `deck/b2b.html` |
+| Промо-ролик | [promo/maker-promo.mp4](https://timofeevaekaterinan-rgb.github.io/maker/promo/maker-promo.mp4) |
 | Обучающие ролики (21 шт., 16:9 и 9:16) | Яндекс Диск, папка «Maker — обучающие ролики»; как пересобрать — [tutorials/](tutorials/README.md) |
 
 ## Архив версий кабинета
@@ -51,12 +55,15 @@
   - PowerPoint и PDF — презентации;
   - CSV — журнал, расходы, отчёт;
   - ZIP-архивы.
-- **[CHANGELOG.md](CHANGELOG.md)** — журнал изменений лендинга.
+- **[CHANGELOG.md](CHANGELOG.md)** — журнал изменений.
+- **Сайт getmaker.ru** живёт в репозитории `gorbarov/maker-app` (`public/landing/`), выкатывается тегом `site-*`. Лендинг здесь — источник дизайна: новые блоки сначала собираются в `landing.html`, потом переносятся туда.
 
 ## Структура
 
 ```
 landing.html         лендинг (на него ведёт index.html)
+examples.html        макет страницы «Примеры»
+pricing.html         макет страницы «Тарифы»
 prototype.html       кабинет — один файл: разметка, стили, логика
 prototype-v1…v5.html архив версий кабинета (см. «Архив версий»)
 vision.html          видение оболочки
@@ -65,6 +72,7 @@ img/                 фото и иллюстрации (intro/ — кадры �
 docs/backend/        всё для подключения бэкенда
 docs/макет-лендинга.png  макет, по которому свёрстан лендинг
 promo/               промо-ролик и рилсы
+deck/                презентации: HTML-исходники, скриншоты, PDF; сборка — node deck/pdf.js
 tutorials/           обучающие ролики: сценарии и сборка (видео — на Яндекс Диске)
 CLAUDE.md            правила UI
 ```

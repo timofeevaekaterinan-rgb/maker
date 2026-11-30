@@ -17,4 +17,11 @@ tutorials/.venv/
 tutorials/upload/
 deck/preview/
 deck/*.pdf
+!deck/Maker — презентация.pdf
+!deck/Maker — для компаний.pdf
 deck/preview-b2b/
+
+# заявка Точка × Сколково — конфиденциально, в публичный репозиторий не выкладываем
+deck/tochka.html
+Maker_Точка_Сколково_2026*.pdf
+rekomendacii-po-prezentac.pdf
